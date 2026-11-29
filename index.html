@@ -117,6 +117,13 @@
   .contact-box h3{margin-top:0}
   .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;background:var(--accent);color:#fff !important;text-decoration:none;border-radius:5px;font-weight:600;font-size:15.5px}
   .btn:hover{background:var(--accent-strong)}
+  /* ---------- activity photos ---------- */
+  .photo-grid{columns:2;column-gap:16px;margin:18px 0 6px}
+  .photo-grid figure.photo{margin:0 0 16px;break-inside:avoid}
+  figure.photo-narrow{max-width:640px}
+  figure.photo{margin:18px 0 6px}
+  figure.photo img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+  figure.photo figcaption{font-size:14px;color:var(--muted);line-height:1.5;margin-top:8px}
   @media (prefers-color-scheme: dark){ .btn{color:#0b1515 !important} }
   /* ---------- footer ---------- */
   footer{background:var(--footer-bg);border-top:1px solid var(--line);margin-top:56px}
@@ -134,6 +141,7 @@
     .topbar-in{padding:8px 16px}
     .topnav a{padding:8px 9px;font-size:15px}
     .snapshot,.cols2{grid-template-columns:1fr}
+    .photo-grid{columns:1}
     ol.glance li{grid-template-columns:34px 1fr}
     .intro{font-size:17.5px}
   }
@@ -302,12 +310,40 @@
         <div class="entry-head"><h3>Environmental Fate and Transport of PAHs in Slow-Moving Streams</h3><span class="date">Master by Research Project</span></div>
         <p>Master by Research thesis investigating the environmental fate and transport of polycyclic aromatic hydrocarbons in slow-moving streams for water-resource protection.</p>
         <div class="tags"><span class="tag">SPE (Solid Phase Extraction)</span><span class="tag">GC-MS</span><span class="tag">GIS Spatial Mapping</span><span class="tag">GETFLOW Simulation</span><span class="tag">Risk Assessment (Monte Carlo)</span></div>
+        <div class="photo-grid">
+          <figure class="photo">
+            <img src="images/lab-pahs-sample-preparation-pipette.jpg" alt="Micropipetting during sample preparation in the laboratory" loading="lazy" />
+            <figcaption>Sample preparation in the laboratory &mdash; micropipetting for solid-phase extraction (SPE) ahead of GC-MS analysis.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="images/lab-pahs-analysis-pipetting.jpg" alt="Preparing samples for contaminant analysis in the laboratory" loading="lazy" />
+            <figcaption>Laboratory analysis &mdash; preparing samples for contaminant detection.</figcaption>
+          </figure>
+        </div>
       </div>
 
       <div class="entry">
         <div class="entry-head"><h3>Water Quality Monitoring of Tasik Kenyir</h3><span class="date">Lake Hydrodynamics &amp; Chemistry</span></div>
         <p>Comprehensive limnological investigation assessing seasonal biogeochemical shifts in Southeast Asia&rsquo;s largest artificial lake reservoir. Core focus: seasonal dynamics of TDS, TOC and SUVA indices in Tasik Kenyir.</p>
         <div class="tags"><span class="tag">TOC / DOC Analysis</span><span class="tag">Spectrophotometry (UV254)</span><span class="tag">SUVA Index Calculation</span><span class="tag">Physicochemical Profiling</span></div>
+        <div class="photo-grid">
+          <figure class="photo">
+            <img src="images/tasik-kenyir-field-sampling-boat.jpg" alt="Field sampling on Tasik Kenyir from a boat with a fellow researcher" loading="lazy" />
+            <figcaption>Field sampling on Tasik Kenyir with a fellow researcher.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="images/tasik-kenyir-insitu-meter-reading.jpg" alt="Recording an in-situ water-quality reading on Tasik Kenyir" loading="lazy" />
+            <figcaption>Recording an in-situ water-quality reading on the lake.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="images/tasik-kenyir-water-quality-meter-demo.jpg" alt="Demonstrating the handheld water-quality meter during fieldwork on Tasik Kenyir" loading="lazy" />
+            <figcaption>Demonstrating the handheld water-quality meter during fieldwork on Tasik Kenyir.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="images/tasik-kenyir-insitu-probe-measurement.jpg" alt="Lowering a probe for in-situ water-quality measurement from the boat" loading="lazy" />
+            <figcaption>Lowering a probe for in-situ water-quality measurement.</figcaption>
+          </figure>
+        </div>
       </div>
 
       <div class="entry">
@@ -320,6 +356,10 @@
         <div class="entry-head"><h3>Advanced Oxidation Treatment</h3><span class="date">Chemical Wastewater Treatment</span></div>
         <p>Experimental investigation into free-radical mediated degradation pathways for recalcitrant chemical contaminants in complex wastewater matrices. Core focus: application of advanced oxidation processes for wastewater contaminants.</p>
         <div class="tags"><span class="tag">Advanced Oxidation Processes (AOPs)</span><span class="tag">Degradation Kinetics</span><span class="tag">Residual Analysis</span></div>
+        <figure class="photo photo-narrow">
+          <img src="images/lab-advanced-oxidation-experiment.jpg" alt="Bench-scale experimental setup for advanced oxidation treatment of wastewater" loading="lazy" />
+          <figcaption>Bench-scale experimental setup for advanced oxidation treatment of wastewater.</figcaption>
+        </figure>
       </div>
 
       <div class="entry">
@@ -441,6 +481,16 @@
 
       <h3 class="sub">Academic Mentorship &amp; Student Training</h3>
       <p>Mentored MS and BS students in Pakistan, Malaysia and France on analytical sample extraction, water quality monitoring methodologies, and GIS-based environmental data interpretation.</p>
+      <div class="photo-grid">
+        <figure class="photo">
+          <img src="images/training-water-quality-field-module-kpsa-2024.jpg" alt="Leading a water-quality field module during KPSA 2024" loading="lazy" />
+          <figcaption>Leading the water-quality field module (KPSA 2024) &mdash; training participants in field measurement.</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/training-water-leadership-camp-presentation.jpg" alt="Presenting at a water resources leadership camp" loading="lazy" />
+          <figcaption>Presenting at a water resources leadership camp.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <!-- CV summary -->
